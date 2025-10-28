@@ -5,6 +5,7 @@ FlappyBird: \
   CMakeFiles/FlappyBird.dir/src/main.cpp.o \
   CMakeFiles/FlappyBird.dir/src/game/game.cpp.o \
   CMakeFiles/FlappyBird.dir/src/game/player.cpp.o \
+  CMakeFiles/FlappyBird.dir/src/game/pipe.cpp.o \
   /usr/lib/libraylib.so \
   /usr/lib/libraylib.so \
   /usr/lib/libstdc++.so \
@@ -46,6 +47,8 @@ CMakeFiles/FlappyBird.dir/src/main.cpp.o:
 CMakeFiles/FlappyBird.dir/src/game/game.cpp.o:
 
 CMakeFiles/FlappyBird.dir/src/game/player.cpp.o:
+
+CMakeFiles/FlappyBird.dir/src/game/pipe.cpp.o:
 
 /usr/lib/libraylib.so:
 

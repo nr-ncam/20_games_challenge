@@ -16,6 +16,8 @@ set(
     src/game/game.h
     src/game/player.cpp
     src/game/player.h
+    src/game/pipe.cpp
+    src/game/pipe.h
 )
 
 add_executable(${PROJECT_NAME} ${SOURCES})

@@ -1,8 +1,7 @@
 #include "player.h"
 
 Player::Player() {
-    std::cout << "Player init" << std::endl;
-    velocity = 0;
+    std::cout << "Player init" << std::endl; velocity = 0;
 }
 
 Player::Player(int _x, int _y) {

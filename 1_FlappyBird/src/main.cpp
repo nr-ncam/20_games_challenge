@@ -21,7 +21,7 @@ int main (int argc, char *argv[]) {
 
     game = new Game();
 
-    while(!WindowShouldClose()) {
+    while(!WindowShouldClose()) { 
         update();
         render();
     }

@@ -160,6 +160,30 @@ src/game/game.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/FlappyBird.dir/build.make CMakeFiles/FlappyBird.dir/src/game/game.cpp.s
 .PHONY : src/game/game.cpp.s
 
+src/game/pipe.o: src/game/pipe.cpp.o
+.PHONY : src/game/pipe.o
+
+# target to build an object file
+src/game/pipe.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/FlappyBird.dir/build.make CMakeFiles/FlappyBird.dir/src/game/pipe.cpp.o
+.PHONY : src/game/pipe.cpp.o
+
+src/game/pipe.i: src/game/pipe.cpp.i
+.PHONY : src/game/pipe.i
+
+# target to preprocess a source file
+src/game/pipe.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/FlappyBird.dir/build.make CMakeFiles/FlappyBird.dir/src/game/pipe.cpp.i
+.PHONY : src/game/pipe.cpp.i
+
+src/game/pipe.s: src/game/pipe.cpp.s
+.PHONY : src/game/pipe.s
+
+# target to generate assembly for a file
+src/game/pipe.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/FlappyBird.dir/build.make CMakeFiles/FlappyBird.dir/src/game/pipe.cpp.s
+.PHONY : src/game/pipe.cpp.s
+
 src/game/player.o: src/game/player.cpp.o
 .PHONY : src/game/player.o
 
@@ -221,6 +245,9 @@ help:
 	@echo "... src/game/game.o"
 	@echo "... src/game/game.i"
 	@echo "... src/game/game.s"
+	@echo "... src/game/pipe.o"
+	@echo "... src/game/pipe.i"
+	@echo "... src/game/pipe.s"
 	@echo "... src/game/player.o"
 	@echo "... src/game/player.i"
 	@echo "... src/game/player.s"

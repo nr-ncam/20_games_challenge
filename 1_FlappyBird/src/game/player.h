@@ -13,10 +13,10 @@ public:
     void render();
 
     int x, y;
-    int w = 40, h = 40;
+    int w = 20, h = 20;
 private:
     float velocity;
-    float max_velocity = 40;
-    float jump_velocity = -10;
-    float gravity = 40;
+    float max_velocity = 10;
+    float jump_velocity = -4;
+    float gravity = 20;
 };

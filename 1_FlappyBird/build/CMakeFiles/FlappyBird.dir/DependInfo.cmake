@@ -9,6 +9,7 @@ set(CMAKE_DEPENDS_LANGUAGES
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
   "/home/nikreta/CodeProjects/20_games_challenge/1_FlappyBird/src/game/game.cpp" "CMakeFiles/FlappyBird.dir/src/game/game.cpp.o" "gcc" "CMakeFiles/FlappyBird.dir/src/game/game.cpp.o.d"
+  "/home/nikreta/CodeProjects/20_games_challenge/1_FlappyBird/src/game/pipe.cpp" "CMakeFiles/FlappyBird.dir/src/game/pipe.cpp.o" "gcc" "CMakeFiles/FlappyBird.dir/src/game/pipe.cpp.o.d"
   "/home/nikreta/CodeProjects/20_games_challenge/1_FlappyBird/src/game/player.cpp" "CMakeFiles/FlappyBird.dir/src/game/player.cpp.o" "gcc" "CMakeFiles/FlappyBird.dir/src/game/player.cpp.o.d"
   "/home/nikreta/CodeProjects/20_games_challenge/1_FlappyBird/src/main.cpp" "CMakeFiles/FlappyBird.dir/src/main.cpp.o" "gcc" "CMakeFiles/FlappyBird.dir/src/main.cpp.o.d"
   "" "FlappyBird" "gcc" "CMakeFiles/FlappyBird.dir/link.d"
