@@ -1,0 +1,3 @@
+/home/nikreta/CodeProjects/20_games_challenge/1_FlappyBird/build/CMakeFiles/FlappyBird.dir
+/home/nikreta/CodeProjects/20_games_challenge/1_FlappyBird/build/CMakeFiles/edit_cache.dir
+/home/nikreta/CodeProjects/20_games_challenge/1_FlappyBird/build/CMakeFiles/rebuild_cache.dir

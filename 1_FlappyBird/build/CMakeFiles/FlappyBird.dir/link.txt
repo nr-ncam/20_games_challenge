@@ -1,0 +1,1 @@
+/usr/bin/c++ -Wl,--dependency-file=CMakeFiles/FlappyBird.dir/link.d CMakeFiles/FlappyBird.dir/src/main.cpp.o CMakeFiles/FlappyBird.dir/src/game/game.cpp.o CMakeFiles/FlappyBird.dir/src/game/player.cpp.o -o FlappyBird  /usr/lib/libraylib.so -L/usr/lib -lraylib
