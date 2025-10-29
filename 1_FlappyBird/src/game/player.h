@@ -12,9 +12,11 @@ public:
     void update();
     void render();
 
+    Rectangle get_player_rec();
+private:
     int x, y;
     int w = 20, h = 20;
-private:
+
     float velocity;
     float max_velocity = 10;
     float jump_velocity = -4;

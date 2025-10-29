@@ -11,8 +11,19 @@
 class Game {
 public:
     Game();
+
+    void game_start();
+
     void update();
+    void update_game();
+    void update_menu();
+
     void render();
+    void render_game();
+    void render_menu();
+
+    void game_over();
+
     void spawn_pipe();
 private:
     Rectangle floor;
@@ -24,4 +35,7 @@ private:
     Pipe* pipes[pipes_amount];
 
     Player* player;
+
+    int score = 0;
+    bool playing = false;
 };

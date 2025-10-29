@@ -13,6 +13,11 @@ public:
     void render();
 
     void respawn();
+
+    int get_x();
+
+    bool collides_with_player(Rectangle player_rec);
+    bool enabled = true;
 private:
     Rectangle upper_part;
     Rectangle lower_part;
